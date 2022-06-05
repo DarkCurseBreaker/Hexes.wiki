@@ -1,1 +1,1 @@
-Welcome to the Hexes wiki!
+Installation instructions [here](https://github.com/DarkCurseBreaker/Hexes/wiki/Installation)!
