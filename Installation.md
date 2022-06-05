@@ -10,6 +10,7 @@
 * Set the install path in the "Select Install Location" browser to C:\Users\<YOURACCOUNT>\AppData\Roaming\.minecraft
 * Make sure that "Create Profile" is checked
 * Click Install
+
 ![fabrinstall](https://user-images.githubusercontent.com/63136603/172048094-71ad2131-062f-46c8-8eed-0dd7fcd60c80.png)
 ## Playing
 * In your minecraft launcher of choice, select the Fabric 1.18.1 version profile created by the Fabric Loader previously
